@@ -75,7 +75,7 @@ public class Main {
         } else if (two >= one && two >= three) {
             System.out.println("Число " + two + " больше двух других чисел");
         } else {
-            System.out.println("Число " + three + " больше двух других чисел");
+            System.out.println("Число " + three + " больше двух других чисеЛ");
         }
     }
     }
